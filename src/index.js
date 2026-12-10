@@ -1,2 +1,4 @@
+import init from "./game.js"
 
-console.log("hey!");
+root = document.getElementById("root");
+init(root)
